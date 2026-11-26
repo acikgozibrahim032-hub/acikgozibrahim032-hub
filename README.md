@@ -1,13 +1,15 @@
 # Formal Mathematics & Computational Number Theory
 
-Independent student researcher working on **formal theorem proving (Lean 4 / Mathlib)**, **Diophantine equations**, **extremal & chromatic graph theory**, and **high-performance computational number theory** (C++20 OpenMP, PARI/GP, Python/SymPy).
+Student researcher interested in **computational number theory**, **real & complex analysis**, **chromatic graph theory**, **combinatorics on words**, and **formal theorem proving (Lean 4 / Mathlib4)**. I pair high-performance C++20/OpenMP solvers, PARI/GP, and AI-assisted agent workflows (Google Antigravity) with strict Lean 4 kernel verification.
 
 ---
 
-## Featured Breakthroughs
+## Featured Formal Proofs & Projects
 
-- **Dirac's 1970 Conjecture (`k = 4, r = 1`, Erdős #944):** Independently discovered a **68-vertex, 204-edge triangle-free Cayley graph on $\mathbb{Z}_{17} \rtimes \mathbb{Z}_4$** ($S = \{4, 13, 27, 37, 43, 57\}$) using a custom offline C++20 OpenMP solver, and formally proved 4-vertex-criticality with 0/204 critical edges inside the Lean 4 kernel (`rfl` bridge, 25.7s, 0 `sorry`, 0 `native_decide`).
-- **Erdős Problem #686 ($N = 25$):** First unconditional **odd-$k$ Lean 4 closure (`k = 3`, 3,113 lines)** via Thue–Mordell descent, continued fractions ($y_1 \le 10^{276}$), and first-principles Padé/Euler-integral irrationality bounds; plus universal even-$k$ sign theorem ($\operatorname{lc}(R_r) < 0$ via Cauchy–Goursat contour integration) and super-quadratic lower bound ($k^2 \lfloor\log_2 k\rfloor < 32n + 10k^2 + 24k$).
+- **Dirac's 1970 Conjecture (`k = 4, r = 1`, Erdős #944):** Independently discovered a **68-vertex, 204-edge triangle-free Cayley graph on $\mathbb{Z}_{17} \rtimes \mathbb{Z}_4$** using an offline C++20 OpenMP solver and proved 4-vertex-criticality with 0/204 critical edges inside the Lean 4 kernel (`rfl` bridge, 25.7s, 0 `sorry`, 0 `native_decide`) — [PR #171](https://github.com/conjectures-io/conjectures-contribution/pull/171).
+- **Ben Green's Open Problem #15 (Independent Full Lean 4 Proof):** Self-contained 125-Lipschitz witness via a 4-uniform substitution, centered eigenvector, and 876-context kernel certificate discharging `Green15.green_15` by `rfl` — [`green15-lean4-proof`](https://github.com/acikgozibrahim032-hub/green15-lean4-proof).
+- **Erdős Problem #686 ($N = 25$):** First unconditional **odd-$k$ Lean 4 closure (`k = 3`, 3,113 lines)** via Thue–Mordell descent, continued fractions, and Padé/Euler-integral bounds ([PR #154](https://github.com/conjectures-io/conjectures-contribution/pull/154)), plus universal even-$k$ sign theorem ($\operatorname{lc}(R_r) < 0$ via Cauchy–Goursat contour integration) and super-quadratic lower bound ([PR #157](https://github.com/conjectures-io/conjectures-contribution/pull/157)).
+- **NASA Space Apps Challenge 2026 (Cambridge):** Collaborative computational project — [`keremsumer2010-tech/aseltech`](https://github.com/keremsumer2010-tech/aseltech).
 
 ---
 
@@ -38,7 +40,7 @@ Every contribution below is standalone, `sorry`-free, `native_decide`-free, veri
 
 ---
 
-## Computational Tooling & Methodology
+## Toolchain & Methodology
 
-- **High-Speed Offline Solvers:** 16-thread C++20 OpenMP bit-parallel coloring, segmented prime sieves, Barrett modular arithmetic, and PARI/GP 2-Selmer / Thue solvers.
-- **Formal Verification Pipeline:** Automated Lean 4 elaboration, forbidden-token & axiom audits, and definitional (`rfl`) bridging against `FormalConjectures`.
+- **Formal Verification:** Lean 4, Mathlib4, `FormalConjectures`, automated axiom & forbidden-token auditing (`verify_lean.sh`).
+- **Computation:** C++20 (OpenMP bit-parallel solvers & sieves), PARI/GP (Thue equations, elliptic curves, 2-Selmer bounds), Python (`SymPy`, `mpmath`, `SciPy`), and AI-assisted formalization workflows (Google Antigravity).
