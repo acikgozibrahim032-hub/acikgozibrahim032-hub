@@ -1,46 +1,32 @@
-# Formal Mathematics & Computational Number Theory
+# İbrahim Açıkgöz
 
-Student researcher interested in **computational number theory**, **real & complex analysis**, **chromatic graph theory**, **combinatorics on words**, and **formal theorem proving (Lean 4 / Mathlib4)**. I pair high-performance C++20/OpenMP solvers, PARI/GP, and AI-assisted agent workflows (Google Antigravity) with strict Lean 4 kernel verification.
-
----
-
-## Featured Formal Proofs & Projects
-
-- **Dirac's 1970 Conjecture (`k = 4, r = 1`, Erdős #944):** Independently discovered a **68-vertex, 204-edge triangle-free Cayley graph on $\mathbb{Z}_{17} \rtimes \mathbb{Z}_4$** using an offline C++20 OpenMP solver and proved 4-vertex-criticality with 0/204 critical edges inside the Lean 4 kernel (`rfl` bridge, 25.7s, 0 `sorry`, 0 `native_decide`) — [PR #171](https://github.com/conjectures-io/conjectures-contribution/pull/171).
-- **Ben Green's Open Problem #15 (Independent Full Lean 4 Proof):** Self-contained 125-Lipschitz witness via a 4-uniform substitution, centered eigenvector, and 876-context kernel certificate discharging `Green15.green_15` by `rfl` — [`green15-lean4-proof`](https://github.com/acikgozibrahim032-hub/green15-lean4-proof).
-- **Erdős Problem #686 ($N = 25$):** First unconditional **odd-$k$ Lean 4 closure (`k = 3`, 3,113 lines)** via Thue–Mordell descent, continued fractions, and Padé/Euler-integral bounds ([PR #154](https://github.com/conjectures-io/conjectures-contribution/pull/154)), plus universal even-$k$ sign theorem ($\operatorname{lc}(R_r) < 0$ via Cauchy–Goursat contour integration) and super-quadratic lower bound ([PR #157](https://github.com/conjectures-io/conjectures-contribution/pull/157)).
-- **NASA Space Apps Challenge 2026 (Cambridge):** Collaborative computational project — [`keremsumer2010-tech/aseltech`](https://github.com/keremsumer2010-tech/aseltech).
+Independent mathematical researcher focusing on **formal verification in Lean 4 / Mathlib**, **combinatorics & number theory**, and **high-performance C++20/OpenMP computational search**.
 
 ---
 
-## All Verified Lean 4 Contributions (18 Pull Requests)
+## Standalone Lean 4 Formalizations
 
-Every contribution below is standalone, `sorry`-free, `native_decide`-free, verified against the pinned `formal-conjectures` (Lean v4.33.1 / Mathlib) toolchain, and audited via `#print axioms` to depend strictly on `[propext, Classical.choice, Quot.sound]`.
-
-| PR | Target & Summary | Status |
-| :---: | :--- | :---: |
-| [#171](https://github.com/conjectures-io/conjectures-contribution/pull/171) | erdos-944 (Dirac conjecture k = 4, r = 1 via 68-vertex Z_17 ⋊ Z_4 Cayley graph) | `OPEN` |
-| [#170](https://github.com/conjectures-io/conjectures-contribution/pull/170) | erdos-942 (powerful_limsup) | `OPEN` |
-| [#169](https://github.com/conjectures-io/conjectures-contribution/pull/169) | erdos-317-variants-claim2 (claim2_inequality) | `OPEN` |
-| [#168](https://github.com/conjectures-io/conjectures-contribution/pull/168) | erdos-889-variants-general (v0_gt_1) | `OPEN` |
-| [#167](https://github.com/conjectures-io/conjectures-contribution/pull/167) | erdos-1056 (verified finite witnesses for k = 2..8) | `OPEN` |
-| [#166](https://github.com/conjectures-io/conjectures-contribution/pull/166) | erdos-770-parts-i (h_eq_add_one & odd_h_unbounded) | `OPEN` |
-| [#165](https://github.com/conjectures-io/conjectures-contribution/pull/165) | wikipedia-gausscircleproblem-error-isbigo (Gauss error bound & Jacobi floor formula) | `OPEN` |
-| [#164](https://github.com/conjectures-io/conjectures-contribution/pull/164) | erdos-887-parts-ii (Rosenfeld infinite family) | `OPEN` |
-| [#163](https://github.com/conjectures-io/conjectures-contribution/pull/163) | erdos-886 (Rosenfeld bound & infinite family) | `OPEN` |
-| [#162](https://github.com/conjectures-io/conjectures-contribution/pull/162) | erdos-10 (two_pows covering system & grechuk_example) | `OPEN` |
-| [#161](https://github.com/conjectures-io/conjectures-contribution/pull/161) | erdos-944 (Dirac conjecture k = 5, r = 1 via C_17(1,3,4,5)) | `OPEN` |
-| [#160](https://github.com/conjectures-io/conjectures-contribution/pull/160) | erdos-287 (Erdos 1932 max_gap >= 2) | `OPEN` |
-| [#159](https://github.com/conjectures-io/conjectures-contribution/pull/159) | erdos-672 (AP reduction, Euler k=4 l=2, Oblath k=5 l=2 & k=3 l=4) | `OPEN` |
-| [#158](https://github.com/conjectures-io/conjectures-contribution/pull/158) | erdos-686-variants-twenty-five (k = 24 unconditional exclusion) | `OPEN` |
-| [#157](https://github.com/conjectures-io/conjectures-contribution/pull/157) | erdos-686-variants-twenty-five (universal even-k lc(R_r) < 0 & super-quadratic n bound) | `OPEN` |
-| [#155](https://github.com/conjectures-io/conjectures-contribution/pull/155) | erdos-686-variants-twenty-five (general bounds, prime-removal, even-k framework, k = 18, 20) | `OPEN` |
-| [#154](https://github.com/conjectures-io/conjectures-contribution/pull/154) | erdos-686-variants-twenty-five (k = 3 full unconditional proof) | `OPEN` |
-| [#153](https://github.com/conjectures-io/conjectures-contribution/pull/153) | erdos-686-variants-twenty-five (k = 6, 14, 16) | `OPEN` |
+- **[green15-lean4-proof](https://github.com/acikgozibrahim032-hub/green15-lean4-proof)** — Complete, kernel-checked Lean 4 proof of **Ben Green's Open Problem #15** (125-Lipschitz 4-uniform substitution, 876-context kernel certificate, 1,325 lines, 0 `sorry`, 0 `native_decide`).
+- **[erdos80-fox-loh-lean4](https://github.com/acikgozibrahim032-hub/erdos80-fox-loh-lean4)** — Standalone, derandomized Lean 4 formalization of the **Fox–Loh (2012)** disproof of **Erdős Problem #80** (`Erdos80.erdos_80`, 1,026 lines, 0 `sorry`, 0 `native_decide`, `rfl` bridge).
 
 ---
 
-## Toolchain & Methodology
+## Open-Problem Lean 4 Contributions (`conjectures-io/conjectures-contribution`)
 
-- **Formal Verification:** Lean 4, Mathlib4, `FormalConjectures`, automated axiom & forbidden-token auditing (`verify_lean.sh`).
-- **Computation:** C++20 (OpenMP bit-parallel solvers & sieves), PARI/GP (Thue equations, elliptic curves, 2-Selmer bounds), Python (`SymPy`, `mpmath`, `SciPy`), and AI-assisted formalization workflows (Google Antigravity).
+**20 verified Lean 4 Pull Requests** across **14 open problems** — all `sorry`-free, `native_decide`-free, using strictly `[propext, Classical.choice, Quot.sound]`:
+([View all open PRs](https://github.com/conjectures-io/conjectures-contribution/pulls?q=is%3Apr+state%3Aopen+author%3Aacikgozibrahim032-hub))
+
+| Problem | PRs | Summary |
+| :--- | :--- | :--- |
+| **Erdős #686** ($N = 25$) | [#153](https://github.com/conjectures-io/conjectures-contribution/pull/153), [#154](https://github.com/conjectures-io/conjectures-contribution/pull/154), [#155](https://github.com/conjectures-io/conjectures-contribution/pull/155), [#157](https://github.com/conjectures-io/conjectures-contribution/pull/157), [#158](https://github.com/conjectures-io/conjectures-contribution/pull/158) | Unconditional `k = 3` Padé/Euler-integral closure (3,113 lines), `k = 6, 14, 16, 18, 20, 24`, universal `lc(R_r) < 0` via Cauchy–Goursat contour integration, super-quadratic bound |
+| **Erdős #944** (Dirac) | [#161](https://github.com/conjectures-io/conjectures-contribution/pull/161), [#171](https://github.com/conjectures-io/conjectures-contribution/pull/171) | `k = 5, r = 1` via $C_{17}(1,3,4,5)$ and `k = 4, r = 1` via 68-vertex triangle-free Cayley graph on $\mathbb{Z}_{17} \rtimes \mathbb{Z}_4$ |
+| **Erdős #1056** | [#167](https://github.com/conjectures-io/conjectures-contribution/pull/167), [#173](https://github.com/conjectures-io/conjectures-contribution/pull/173) | In-kernel prime witnesses for `k = 2..8` and `k = 9..12` (`p = 4093, 3011, 109379, 52163`) |
+| **Erdős #85** | [#172](https://github.com/conjectures-io/conjectures-contribution/pull/172) | Reiman cherry-counting upper bound, exact $f(1..6)$, drop $f(4) < f(3)$, and in-kernel $C_4$-free extremal witnesses $f(10)=4, f(15)=5, f(16)=5$ |
+| **Erdős #672** | [#159](https://github.com/conjectures-io/conjectures-contribution/pull/159) | Arithmetic progression reduction, Euler (`k=4, l=2m`) and Obláth (`k=5, l=2m`, `k=3, l=4m`) cases |
+| **Additional Open Targets** | [#160](https://github.com/conjectures-io/conjectures-contribution/pull/160), [#162](https://github.com/conjectures-io/conjectures-contribution/pull/162), [#163](https://github.com/conjectures-io/conjectures-contribution/pull/163), [#164](https://github.com/conjectures-io/conjectures-contribution/pull/164), [#165](https://github.com/conjectures-io/conjectures-contribution/pull/165), [#166](https://github.com/conjectures-io/conjectures-contribution/pull/166), [#168](https://github.com/conjectures-io/conjectures-contribution/pull/168), [#169](https://github.com/conjectures-io/conjectures-contribution/pull/169), [#170](https://github.com/conjectures-io/conjectures-contribution/pull/170) | First-mover verified pieces on Erdős `#287`, `#10`, `#886`, `#887(ii)`, Gauss Circle Problem, `#770(i)`, `#889`, `#317`, and `#942` |
+
+---
+
+## Competitions & Projects
+
+- **NASA Space Apps Challenge 2026 (Cambridge):** Team project repository — [keremsumer2010-tech/aseltech](https://github.com/keremsumer2010-tech/aseltech)
