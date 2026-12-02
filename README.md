@@ -6,8 +6,9 @@ Independent mathematical researcher focusing on **formal verification in Lean 4 
 
 ## Standalone Lean 4 Formalizations
 
+- **[erdos686-lean4-proof](https://github.com/acikgozibrahim032-hub/erdos686-lean4-proof)** — Modular Lean 4 formalization & solved/open sub-lemma roadmap for **Erdős Problem #686 ($N = 25$)** (11,757 lines across 12 verified modules: unconditional `k = 3`, universal `lc(R_r) < 0`, `k = 6, 14, 16, 18, 20, 24`, 0 `sorry`, 0 `native_decide`).
 - **[green15-lean4-proof](https://github.com/acikgozibrahim032-hub/green15-lean4-proof)** — Complete, kernel-checked Lean 4 proof of **Ben Green's Open Problem #15** (125-Lipschitz 4-uniform substitution, 876-context kernel certificate, 1,325 lines, 0 `sorry`, 0 `native_decide`).
-- **[erdos80-fox-loh-lean4](https://github.com/acikgozibrahim032-hub/erdos80-fox-loh-lean4)** — Standalone, derandomized Lean 4 formalization of the **Fox–Loh (2012)** disproof of **Erdős Problem #80** (`Erdos80.erdos_80`, 1,026 lines, 0 `sorry`, 0 `native_decide`, `rfl` bridge).
+- **[erdos80-fox-loh-lean4](https://github.com/acikgozibrahim032-hub/erdos80-fox-loh-lean4)** — Standalone, derandomized Lean 4 formalization of the **Fox–Loh (2012)** disproof of **Erdős Problem #80** (`Erdos80.erdos_80`, 1,026 lines, 0 `sorry`, 0 `native_decide`, `rfl` bridge; upstream [google-deepmind/formal-conjectures#8934](https://github.com/google-deepmind/formal-conjectures/pull/8934)).
 
 ---
 
