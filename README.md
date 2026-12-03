@@ -2,6 +2,8 @@
 
 Independent mathematical researcher focusing on **formal verification in Lean 4 / Mathlib**, **combinatorics & number theory**, and **high-performance C++20/OpenMP computational search**.
 
+> **Google DeepMind [`formal-conjectures`](https://github.com/google-deepmind/formal-conjectures):** 1 Approved PR awaiting merge ([#8934](https://github.com/google-deepmind/formal-conjectures/pull/8934) — Erdős #80) & 1 open PR under review ([#9201](https://github.com/google-deepmind/formal-conjectures/pull/9201) — Erdős #688).
+
 ---
 
 ## Standalone Lean 4 Formalizations (All 4 CI-Verified)
