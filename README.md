@@ -1,5 +1,7 @@
 # İbrahim Açıkgöz
 
+[![Google DeepMind formal-conjectures](https://img.shields.io/badge/Google_DeepMind_formal--conjectures-1_Approved_%C2%B7_2_Open_PRs-4285F4?style=flat-square&logo=google)](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aacikgozibrahim032-hub) [![Lean 4 CI](https://img.shields.io/badge/Lean_4_Repos-5%2F5_CI_Passing-2ea44f?style=flat-square)](https://github.com/acikgozibrahim032-hub?tab=repositories) [![Conjectures PRs](https://img.shields.io/badge/Conjectures.io-26_Open_PRs-6f42c1?style=flat-square)](https://github.com/conjectures-io/conjectures-contribution/pulls?q=is%3Apr+state%3Aopen+author%3Aacikgozibrahim032-hub)
+
 Independent mathematical researcher focusing on **formal verification in Lean 4 / Mathlib**, **combinatorics & number theory**, and **high-performance C++20/OpenMP computational search**.
 
 > **Google DeepMind [`formal-conjectures`](https://github.com/google-deepmind/formal-conjectures):** 1 Approved PR awaiting merge ([#8934](https://github.com/google-deepmind/formal-conjectures/pull/8934) — Erdős #80) & 2 open PRs under review ([#9201](https://github.com/google-deepmind/formal-conjectures/pull/9201) — Erdős #688, [#9256](https://github.com/google-deepmind/formal-conjectures/pull/9256) — Erdős #727).
